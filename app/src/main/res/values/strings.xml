@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Danish Alphabets AI</string>
+    <string name="home">Home</string>
+    <string name="alphabet">Alphabet</string>
+    <string name="words">Words</string>
+    <string name="scanner">Scanner</string>
+    <string name="chat">Chat</string>
+    <string name="special_letters">Special Letters</string>
+    <string name="phrases">Phrases</string>
+    <string name="numbers">Numbers</string>
+    <string name="culture">Culture</string>
+    <string name="ask_ai">Ask AI</string>
+    <string name="speak">Speak</string>
+    <string name="stop">Stop</string>
+</resources>
